@@ -1,0 +1,1 @@
+CREATE DATABASE CLE_Assignments;
